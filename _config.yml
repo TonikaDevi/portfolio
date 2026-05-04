@@ -1,0 +1,27 @@
+title: Avanigadda Tonika Devi Portfolio
+description: Computer Science Professional | Machine Learning & Cloud Computing
+author: Avanigadda Tonika Devi
+baseurl: "/portfolio"
+url: "https://TonikaDevi.github.io"
+
+# Jekyll settings
+markdown: kramdown
+theme: jekyll-theme-minimal
+permalink: /:title/
+
+# Build settings
+exclude:
+  - .gitignore
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /project/:path/
+  experience:
+    output: true
+    permalink: /experience/:path/
